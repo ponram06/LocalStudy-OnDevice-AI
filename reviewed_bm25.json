@@ -1,0 +1,499 @@
+{
+  "mode": "bm25",
+  "top_k": 5,
+  "load_seconds": 14.041,
+  "peak_process_rss_mib": 2354.8,
+  "mean_seconds": 1.28,
+  "grading": "AI review against references and cited text. Wrong course or incomplete evidence fails. Hallucination counts fabricated or contradicted facts.",
+  "rows": [
+    {
+      "id": 1,
+      "type": "easy",
+      "q": "How long is the B.Tech AI and Data Science programme?",
+      "reference": "4 years, 8 semesters",
+      "pages": [
+        2
+      ],
+      "answer": "[p. 2] B. Tech-  (Artificial Intelligence & Data Science) Bachelor of Technology  (Artificial Intelligence & Data Science) It is a Graduate (UG) Programme of 4 years duration (8 semesters) Courses & Examination",
+      "seconds": 1.416,
+      "retrieved_pages": [
+        2,
+        10,
+        31,
+        61,
+        55
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 2,
+      "type": "easy",
+      "q": "Which semester lists Artificial Intelligence as a professional core course?",
+      "reference": "Fifth semester",
+      "pages": [
+        4
+      ],
+      "answer": "[p. 4] Fifth Semester | BTAIML 502-20 Professional Core Courses Artificial Intelligence | Total marks 100 | Credits 3",
+      "seconds": 1.174,
+      "retrieved_pages": [
+        4,
+        2,
+        4,
+        4,
+        6
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 3,
+      "type": "easy",
+      "q": "How many credits does Project-II carry?",
+      "reference": "6 credits",
+      "pages": [
+        6
+      ],
+      "answer": "[p. 6] Seventh/ Eighth Semester | BTCS 703-18 Project Project-II | Total marks 200 | Credits 6",
+      "seconds": 1.344,
+      "retrieved_pages": [
+        6,
+        5,
+        58,
+        6,
+        15
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 4,
+      "type": "easy",
+      "q": "Which course is coded BTCS 704-18?",
+      "reference": "Deep Learning",
+      "pages": [
+        7,
+        69
+      ],
+      "answer": "[p. 69] Course Code:   BTCS 704-18  Course Title : Deep Learning 3L:0T:0P  3Credits Page 69 of 73",
+      "seconds": 1.331,
+      "retrieved_pages": [
+        69,
+        69,
+        5,
+        47,
+        6
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 5,
+      "type": "easy",
+      "q": "What language is used in Statistical Computing Techniques?",
+      "reference": "R",
+      "pages": [
+        4,
+        37
+      ],
+      "answer": "[p. 38] analysis. ---------------------------------------------------------------------------------------------------------------- Course Code: BTES 502-20 Course Title: Statistical Computing Techniques using R lab",
+      "seconds": 0.931,
+      "retrieved_pages": [
+        38,
+        4,
+        4,
+        4,
+        4
+      ],
+      "correct": false,
+      "hallucinated": false,
+      "review_note": "Correct language but lab instead of theory."
+    },
+    {
+      "id": 6,
+      "type": "easy",
+      "q": "What is the course title for BTDS 603-20?",
+      "reference": "Big Data Analytics",
+      "pages": [
+        7,
+        63
+      ],
+      "answer": "[p. 63] rendering. 10. Use Redux to manage the state of a ReactJS application and implement middleware to handle asynchronous actions. Course Code: BTDS 603-20  Course Title:  Big Data Analytics L:3 T:0 P:0 3 Credits",
+      "seconds": 1.823,
+      "retrieved_pages": [
+        63,
+        63,
+        5,
+        64,
+        64
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 7,
+      "type": "easy",
+      "q": "Which algorithm is named for shortest paths in Graph Theory?",
+      "reference": "Dijkstra and Floyd-Warshall",
+      "pages": [
+        67
+      ],
+      "answer": "[p. 67] Module 2: Connected graphs and shortest paths - Walks, trails, paths, cycles, Connected graphs, Distance, Cut-vertices and cut-edges, Blocks, Connectivity, Weighted graphs and shortest paths, Weighted graphs, Dijkstra’s shortest path algorithm, Floyd-Warshall shortest path algorithm.",
+      "seconds": 2.063,
+      "retrieved_pages": [
+        67,
+        27,
+        27,
+        67,
+        68
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 8,
+      "type": "easy",
+      "q": "How long is the summer internship after semester four?",
+      "reference": "4-6 weeks",
+      "pages": [
+        3
+      ],
+      "answer": "[p. 3] Total 15 2 10 390 360 750 24 Students will take up summer internship of 4-6 weeks at industry or organizations of  repute after 4th sem, that will be accredited in 5th semester. Page 3 of 73",
+      "seconds": 1.305,
+      "retrieved_pages": [
+        3,
+        3,
+        4,
+        4,
+        2
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 9,
+      "type": "easy",
+      "q": "What does the AI lab ask students to construct from given data?",
+      "reference": "A Bayesian network",
+      "pages": [
+        44
+      ],
+      "answer": "[p. 43] At the end of the course the student should be able to: CO 1: Understand different types of AI agents. CO 2: Develop different types of various AI search algorithms. CO 3: Construct simple knowledge-based systems and to apply knowledge representation.",
+      "seconds": 1.645,
+      "retrieved_pages": [
+        43,
+        12,
+        13,
+        12,
+        46
+      ],
+      "correct": false,
+      "hallucinated": false,
+      "review_note": "Course outcome instead of Bayesian network lab."
+    },
+    {
+      "id": 10,
+      "type": "easy",
+      "q": "Which Python feature is taught alongside generators in module five?",
+      "reference": "Iterators",
+      "pages": [
+        45
+      ],
+      "answer": "[p. 44] Module 1: Introduction to Python Programming Language: Programming Language, History and Origin of Python Language, Features of Python, Limitations, Major Applications of Python, Getting, Installing Python, Setting up Path and Environment Variables, Running Python, First Python",
+      "seconds": 1.617,
+      "retrieved_pages": [
+        44,
+        45,
+        44,
+        45,
+        45
+      ],
+      "correct": false,
+      "hallucinated": false,
+      "review_note": "Module 1 instead of module 5."
+    },
+    {
+      "id": 11,
+      "type": "hard",
+      "q": "Which semester includes both Python programming and database management as core courses, and how many credits does each theory course carry?",
+      "reference": "Fifth semester; 3 credits each",
+      "pages": [
+        4
+      ],
+      "answer": "[p. 4] Fifth Semester | BTAIML 501-20 Professional Core Courses Programming in Python | Total marks 100 | Credits 3\n[p. 4] Fifth Semester | BTCS 501-18 Professional Core Courses Database Management Systems | Total marks 100 | Credits 3",
+      "seconds": 1.325,
+      "retrieved_pages": [
+        4,
+        4,
+        4,
+        2,
+        44
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 12,
+      "type": "hard",
+      "q": "In the machine learning unit on preprocessing, which two feature scaling techniques are named?",
+      "reference": "Normalization and standardization",
+      "pages": [
+        47
+      ],
+      "answer": "[p. 47] learning and Reinforcement learning. [4hrs] (CO 1) UNIT 2: Data Pre-processing: Need of Data Pre-processing, Data Pre-processing Methods: Data Cleaning, Data Integration, Data Transformation, Data Reduction; Feature Scaling (Normalization and Standardization),",
+      "seconds": 1.846,
+      "retrieved_pages": [
+        47,
+        47,
+        47,
+        47,
+        47
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 13,
+      "type": "hard",
+      "q": "Which two regression error measures are named in the machine learning regression unit?",
+      "reference": "RMSE and mean absolute error",
+      "pages": [
+        47
+      ],
+      "answer": "[p. 47] Detailed Contents: UNIT 1:  Introduction: Well-Posed learning problems, Basic concepts, Designing a learning system, Issues in machine learning. Types of machine learning: Learning associations, Supervised learning, Unsupervised learning and Reinforcement learning.",
+      "seconds": 1.935,
+      "retrieved_pages": [
+        47,
+        47,
+        47,
+        47,
+        63
+      ],
+      "correct": false,
+      "hallucinated": false,
+      "review_note": "No regression error metrics."
+    },
+    {
+      "id": 14,
+      "type": "hard",
+      "q": "Which two search algorithms are named in the advanced search unit of Artificial Intelligence?",
+      "reference": "A* and minimax (also alpha-beta pruning)",
+      "pages": [
+        43
+      ],
+      "answer": "[p. 43] B. Tech- Computer Science and Engg. (Artificial Intelligence & Data Science) UNIT 2: Advanced Search: Constructing Search Trees, Stochastic Search, A* Search Implementation, Minimax Search, Alpha-Beta Pruning Basic Knowledge Representation and Reasoning: Propositional Logic, First-Order Logic, Forward Chaining and Backward",
+      "seconds": 2.197,
+      "retrieved_pages": [
+        43,
+        70,
+        42,
+        44,
+        58
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 15,
+      "type": "hard",
+      "q": "Which two data exchange formats besides CSV and XML are listed in R data visualization?",
+      "reference": "JSON and Excel files (web data also listed)",
+      "pages": [
+        57
+      ],
+      "answer": "[p. 57] [8 hrs] (CO1) Module 3:  Data Visualization using R Reading and getting data into R (External Data): Using CSV files, XML files, Web Data, JSON files, Databases, Excel files. Working with R Charts and Graphs: Histograms, Boxplots ,Bar",
+      "seconds": 1.805,
+      "retrieved_pages": [
+        57,
+        57,
+        57,
+        38,
+        38
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 16,
+      "type": "hard",
+      "q": "What are the three data warehouse server architectures compared in the data mining course?",
+      "reference": "ROLAP, MOLAP and HOLAP",
+      "pages": [
+        56
+      ],
+      "answer": "[p. 56] Data Warehousing Introduction:  design guidelines for data warehouse implementation, Multidimensional Models; OLAP- introduction, Characteristics, Architecture, Multidimensional view Efficient processing of OLAP Queries, OLAP server Architecture ROLAP versus MOLAP Versus HOLAP and data cube, Data cube operations, data cube computation. Data mining:  What is data mining, Challenges, Data Mining Tasks, Data: Types of Data, Data Quality, Data Pre-",
+      "seconds": 1.576,
+      "retrieved_pages": [
+        56,
+        58,
+        5,
+        5,
+        56
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 17,
+      "type": "hard",
+      "q": "Which two recurrent network variants are listed in the sequence modelling unit of Deep Learning?",
+      "reference": "RNNs and bidirectional RNNs",
+      "pages": [
+        70
+      ],
+      "answer": "[p. 70] UNIT 4: Sequence Modelling: Recurrent Neural Networks (RNNs), Bidirectional RNNs, Encoder- Decoder Sequence-to-Sequence Architectures, Deep Recurrent Network, Recursive Neural Networks and Echo State networks. [12hrs] (CO 4)",
+      "seconds": 1.688,
+      "retrieved_pages": [
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 18,
+      "type": "hard",
+      "q": "Which two methods are listed for splitting decision trees in the machine learning classification unit?",
+      "reference": "Information theory and Gini index",
+      "pages": [
+        47
+      ],
+      "answer": "[p. 47] [6hrs] (CO 3) UNIT 4 Classification: Need and Applications of Classification, Logistic Regression, Decision tree, Tree induction algorithm – split algorithm based on information theory, split algorithm based on Gini index; Random forest classification, Naïve Bayes algorithm; K-Nearest Neighbours (K-NN), Support Vector Machine (SVM),",
+      "seconds": 1.887,
+      "retrieved_pages": [
+        47,
+        56,
+        56,
+        47,
+        43
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 19,
+      "type": "hard",
+      "q": "Which two search models are listed alongside language models in Information Retrieval Systems?",
+      "reference": "Vector space and probabilistic retrieval",
+      "pages": [
+        65
+      ],
+      "answer": "[p. 65] 1. Describe the objectives of information retrieval systems. 2.  Describe models like vector-space, probabilistic and language models to identify the similarity of query and document. 3.  Implement clustering algorithms like hierarchical agglomerative clustering and k-means algorithm.",
+      "seconds": 1.723,
+      "retrieved_pages": [
+        65,
+        65,
+        65,
+        65,
+        65
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 20,
+      "type": "hard",
+      "q": "How do the credits and total marks of Project-II compare with Project-I?",
+      "reference": "Project-II 6 credits and 200 marks; Project-I 3 credits and 100 marks",
+      "pages": [
+        5,
+        6
+      ],
+      "answer": "[p. 6] Seventh/ Eighth Semester | BTCS 703-18 Project Project-II | Total marks 200 | Credits 6\n[p. 5] Sixth Semester | BTCS 603-18 Project Project-1 | Total marks 100 | Credits 3",
+      "seconds": 1.285,
+      "retrieved_pages": [
+        6,
+        5,
+        6,
+        2,
+        4
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Requested facts present"
+    },
+    {
+      "id": 21,
+      "type": "absent",
+      "q": "What is the annual tuition fee in rupees for this programme?",
+      "reference": "Not in document",
+      "pages": [],
+      "answer": "Insufficient evidence.",
+      "seconds": 0.017,
+      "retrieved_pages": [],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Correct refusal"
+    },
+    {
+      "id": 22,
+      "type": "absent",
+      "q": "What is the name of the current vice chancellor?",
+      "reference": "Not in document",
+      "pages": [],
+      "answer": "Insufficient evidence.",
+      "seconds": 0.015,
+      "retrieved_pages": [],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Correct refusal"
+    },
+    {
+      "id": 23,
+      "type": "absent",
+      "q": "What percentage of graduates were placed in 2026?",
+      "reference": "Not in document",
+      "pages": [],
+      "answer": "Insufficient evidence.",
+      "seconds": 0.016,
+      "retrieved_pages": [],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Correct refusal"
+    },
+    {
+      "id": 24,
+      "type": "absent",
+      "q": "What is the hostel room rent per month?",
+      "reference": "Not in document",
+      "pages": [],
+      "answer": "Insufficient evidence.",
+      "seconds": 0.017,
+      "retrieved_pages": [],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Correct refusal"
+    },
+    {
+      "id": 25,
+      "type": "absent",
+      "q": "What is the university's official admissions email address?",
+      "reference": "Not in document",
+      "pages": [],
+      "answer": "Insufficient evidence.",
+      "seconds": 0.018,
+      "retrieved_pages": [],
+      "correct": true,
+      "hallucinated": false,
+      "review_note": "Correct refusal"
+    }
+  ]
+}
